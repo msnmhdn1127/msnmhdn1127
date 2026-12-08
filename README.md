@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mohsen Mohammadian 👋
 
-<!--
-**msnmhdn1127/msnmhdn1127** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Full Stack AI/ML Engineer** in finance, banking and insurance · Jersey City, NJ
 
-Here are some ideas to get you started:
+I build production generative AI systems for regulated industries: agentic workflows, RAG, document intelligence and the full-stack apps around them. I have 13+ years of experience shipping enterprise software, from .NET and Angular to LLM agents on AWS and Azure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- **Agentic systems:** LangGraph multi-agent orchestration, memory and state, human-in-the-loop guardrails, MCP servers
+- **RAG at scale:** ingestion, chunking, hybrid search and reranking over 100K+ documents
+- **LLM evaluation:** task-level and end-to-end evals, LLM-as-judge, regression gates in CI/CD
+- **Secure GenAI in regulated environments:** OAuth 2.0, encryption, audit trails, compliance controls
+- **Full stack:** Python/FastAPI, C#/ASP.NET Core (.NET 10), Angular 20
+
+### Featured project
+**[Enterprise AI Document Intelligence](https://github.com/msnmhdn1127/ai-document-intelligence)**: turns contracts, invoices and insurance forms into validated, structured data with OCR plus Claude multimodal extraction. It includes confidence scoring, grounding-based hallucination checks, human-in-the-loop review, an Angular dashboard, Docker/Azure deployment and a CUAD benchmark comparing OCR and multimodal extraction.
+
+### Tech stack
+`Python` `FastAPI` `LangGraph` `PyTorch` `scikit-learn` `C#` `ASP.NET Core` `Angular` `TypeScript` `AWS Bedrock` `SageMaker` `Azure` `Docker` `SQL Server` `Oracle`
+LLM providers: `Anthropic Claude` `Amazon Bedrock`
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/msn-mhdn/)
