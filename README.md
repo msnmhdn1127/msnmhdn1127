@@ -11,8 +11,14 @@ I build production generative AI systems for regulated industries: agentic workf
 - **Secure GenAI in regulated environments:** OAuth 2.0, encryption, audit trails, compliance controls
 - **Full stack:** Python/FastAPI, C#/ASP.NET Core (.NET 10), Angular 20
 
-### Featured project
+### Featured projects
 **[Enterprise AI Document Intelligence](https://github.com/msnmhdn1127/ai-document-intelligence)**: turns contracts, invoices and insurance forms into validated, structured data with OCR plus Claude multimodal extraction. It includes confidence scoring, grounding-based hallucination checks, human-in-the-loop review, an Angular dashboard, Docker/Azure deployment and a CUAD benchmark comparing OCR and multimodal extraction.
+
+**[Enterprise Search and Advanced RAG](https://github.com/msnmhdn1127/enterprise-search-and-advanced-rag)**: hybrid retrieval-augmented generation over documents, tickets, wiki pages, chat and email. It has document-level access control, Claude answers with source citations, Jira/Confluence/Slack/SharePoint connectors, an Angular frontend and an evaluation harness that compares dense, BM25, hybrid and reranked retrieval (Recall@K, MRR, NDCG, RAGAS, DeepEval, latency and cost) on EnterpriseRAG-Bench and a 12-question golden set.
+
+![Enterprise Search: answering handbook questions with cited sources](images/enterprise-search-ask.png)
+
+![Enterprise Search: documents page](images/enterprise-search-documents.png)
 
 ### Tech stack
 `Python` `FastAPI` `LangGraph` `PyTorch` `scikit-learn` `C#` `ASP.NET Core` `Angular` `TypeScript` `AWS Bedrock` `SageMaker` `Azure` `Docker` `SQL Server` `Oracle`
