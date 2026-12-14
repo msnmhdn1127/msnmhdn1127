@@ -20,6 +20,7 @@ I build production generative AI systems for regulated industries: agentic workf
 ![Enterprise Search: documents page](images/enterprise-search-documents.png)
 
 **[Conversation Intelligence Platform](https://github.com/msnmhdn1127/Conversation-Intelligence-Platform)**: turns recorded business meetings into speaker-labelled transcripts and actionable insights. Faster-Whisper transcribes the audio and pyannote separates the speakers, then Claude writes the summary and pulls out decisions and action items with owners and deadlines, which export as PDF or Word minutes. A FastAPI backend with a Redis job queue and worker, PostgreSQL with pgvector and an Angular app run the pipeline, and every stage is evaluated on the AMI Meeting Corpus with WER, CER, DER, real-time factor and action-item and decision F1.
+
 ![Conversation Intelligence: meeting detail with insights and transcript](images/conversation-intelligence-meeting-detail.png)
 
 ![Conversation Intelligence: meeting list](images/conversation-intelligence-meetings.png)
